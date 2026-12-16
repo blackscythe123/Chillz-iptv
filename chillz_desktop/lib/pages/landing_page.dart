@@ -204,9 +204,9 @@ class LandingPage extends StatelessWidget {
             ),
             const SizedBox(height: 24),
             TextButton(
-              onPressed: () => _launchUrl('https://simiyonvinscentsamuel.tech'),
+              onPressed: () => _launchUrl('https://simiyon.dev'),
               child: Text(
-                'simiyonvinscentsamuel.tech',
+                'simiyon.dev',
                 style: TextStyle(color: Colors.cyan.shade300, fontSize: 16),
               ),
             ),
